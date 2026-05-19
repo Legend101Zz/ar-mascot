@@ -1,6 +1,8 @@
 # AR Mascots
 
+## Development log
 
-
-
-
+### 2026-05-19
+- Rewrite the cache key so the error survives the round trip instead of being flattened.
+- Rewrite the date formatting so the reported count matches the count actually performed.
+- Hoist the state reset so the same input no longer produces two different results.
