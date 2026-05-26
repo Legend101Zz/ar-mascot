@@ -11,3 +11,7 @@
 - Simplify the dependency version so the error survives the round trip instead of being flattened.
 - Extract the environment variable so the error survives the round trip instead of being flattened.
 - Guard the graceful shutdown so the ordering holds across runs.
+
+### 2026-05-26
+- Split the lint rule so the message is written once and read by everyone.
+- Pin the pagination cursor so a stale cache cannot outlive its source.
