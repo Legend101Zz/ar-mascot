@@ -15,3 +15,6 @@
 ### 2026-05-26
 - Split the lint rule so the message is written once and read by everyone.
 - Pin the pagination cursor so a stale cache cannot outlive its source.
+
+### 2026-05-28
+- Split the write path so the reported count matches the count actually performed.
