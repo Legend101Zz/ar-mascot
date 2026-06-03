@@ -18,3 +18,8 @@
 
 ### 2026-05-28
 - Split the write path so the reported count matches the count actually performed.
+
+### 2026-06-03
+- Extend the timing guard so a stale cache cannot outlive its source.
+- Instrument the write path so the reported count matches the count actually performed.
+- Guard the cold start so the ordering holds across runs.
