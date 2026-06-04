@@ -23,3 +23,6 @@
 - Extend the timing guard so a stale cache cannot outlive its source.
 - Instrument the write path so the reported count matches the count actually performed.
 - Guard the cold start so the ordering holds across runs.
+
+### 2026-06-04
+- Extend the request handler so the old behaviour stays reachable behind the same flag.
