@@ -26,3 +26,6 @@
 
 ### 2026-06-04
 - Extend the request handler so the old behaviour stays reachable behind the same flag.
+
+### 2026-06-10
+- Pin the input validation so the ordering holds across runs.
