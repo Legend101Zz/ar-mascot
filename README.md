@@ -29,3 +29,8 @@
 
 ### 2026-06-10
 - Pin the input validation so the ordering holds across runs.
+
+### 2026-06-11
+- Instrument the file watcher so a failure names the thing that actually failed.
+- Hoist the pagination cursor so a truncated input is rejected rather than silently accepted.
+- Rewrite the test fixture so the reported count matches the count actually performed.
